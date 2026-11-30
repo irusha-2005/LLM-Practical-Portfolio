@@ -3,8 +3,8 @@
 
 | Name | Student ID | Role / Contribution |
 |------|------------|---------------------|
-| [Irusha Kaththriarachchi] | [10965246] | [LLM prompting, wrote README and mock-up] |
-| [Palliyaralage Almeida] | [10965210] | [ research on existing products and visual design] |
+| [Irusha Kaththriarachchi] | 10965246 | LLM prompting, wrote README and mock-up |
+| [Palliyaralage Almeida] | 10965210 |  research on existing products and visual design |
 
 
 ## Problem statement
