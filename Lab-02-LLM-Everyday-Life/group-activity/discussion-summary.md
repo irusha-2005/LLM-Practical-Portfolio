@@ -37,10 +37,6 @@ The prompts we sent to the LLM, in order. The matching screenshots are in `../sc
 | Shared "leave-at-campus" storage service | Good for heavy books, but needs staff and space |
 
 
-## What we changed or rejected from the LLM's suggestions
-- [Example: The LLM suggested a built-in solar panel. We rejected it because it adds cost and little power indoors.]
-- [Example: We narrowed the target user from "all students" to "commuting students with laptops".]
-- [Add your own, with the reason.]
 
 ## Weaknesses found (from the critical-review step)
 - Extra electronics make the bag heavier and more expensive.
